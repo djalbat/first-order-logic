@@ -1,8 +1,8 @@
 
 
-                              statement  ::=  ( "∃!" | "∃" | "∀" ) ` argument metaArgument             (-12)
+                              statement  ::=  ( "∃!" | "∃" | "∀" ) ` argument metaArgument             - LOGIC_QUANTIFICATION
 
-                                           |  argument "is" ( "𝘣𝘰𝘶𝘯𝘥" | "𝘧𝘳𝘦𝘦" ) "in" ` metaArgument   (-11)
+                                           |  argument "is" ( "𝘣𝘰𝘶𝘯𝘥" | "𝘧𝘳𝘦𝘦" ) "in" ` metaArgument   - LOGIC_BOUND_OR_FREE
 
                                            ;
 
